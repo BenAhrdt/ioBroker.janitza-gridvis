@@ -1,9 +1,22 @@
 {
   "common": {
     "name": "janitza-gridvis",
-    "version": "3.7.9",
+    "version": "3.7.10",
     "eraseOnUpload": true,
     "news": {
+      "3.7.10": {
+        "en": "Adapter requires node.js >= 22 now\nupdate @iobroker/testing to 6.3.4\nupdate @types/node to 22.20.8\ncorrect untranslated Portuguese admin translations",
+        "de": "Adapter benötigt jetzt node.js >= 22\nupdate @iobroker /test auf 6.3.4\nupdate @types /node auf 22.20.8\nKorrigieren Sie unübersetzte Admin-Übersetzungen",
+        "ru": "Теперь для адаптера требуется файл node.js >= 22\nобновить @iobroker /testing до 6.3.4\nобновите @types /node до 22.20.8\nправильные непереведенные переводы администраторов на португальский язык",
+        "pt": "O adaptador exige node.js >= 2\natualize @iobroker /testing à 6.3.4\natualize @types /node até 22.20.8\ncorrigir traduções não traduzidas do admin em português",
+        "nl": "Voor de adapter is nu node.js >= 22 nodig\nupdate @iobroker /testing naar 6.3.4\nupdate @types /node naar 22.20.8\ncorrecte onvertaalde Portugese administratieve vertalingen",
+        "fr": "Adapter nécessite node.js >= 22\nmise à jour @iobroker /testing en 6.3.4\nmise à jour @types /node au 22.20.8\ntraductions administratives correctes et non traduites en portugais",
+        "it": "Adapter richiede node.js =2 ora\naggiorna @iobroker /testing a 6.3.4\naggiorna @types /node a 22.20.8\ncorrette traduzioni amministrative in portoghese non tradotte",
+        "es": "El adaptador necesita node.js >= 22 ahora\nactualice @iobroker /testing a 6.3.4\nactualice @types /node a 2.20.8\ncorregir traducciones administrativas al portugués sin traducir",
+        "pl": "Adapter wymaga teraz node.js >= 22\nzaktualizuj @iobroker /testing do wersji 6.3.4\nzaktualizuj @types /node do 22.20.8\npopraw nietłumaczone portugalskie tłumaczenia administratora",
+        "uk": "Адаптер вимагає node.js >= 22 зараз\nоновити @iobroker /тестування до 6.3.4\nоновити @types /вузол до 22.20.8\nправильні неперекладені португальські переклади адміністратора",
+        "zh-cn": "适配器现在需要 node.js >= 22\n将 @iobroker /testing 更新到 6.3.4\n将 @types /node 更新到 22.20.8\n更正未翻译的葡萄牙语管理员翻译"
+      },
       "3.7.9": {
         "en": "remove wrong debug warn logging",
         "de": "entfernen falsche debug warnen protokollierung",
@@ -81,19 +94,6 @@
         "pl": "użyj aportuj zamiast axios i ustaw język na jOBroker",
         "uk": "використовувати fetch замість осі і встановити мову в мову ioBroker",
         "zh-cn": "使用抓取而不是轴并设置语言到ioBroker语言"
-      },
-      "3.7.1": {
-        "en": "bugfixing model type === undefined",
-        "de": "bugfixing model type == undefiniert",
-        "ru": "тип модели исправления ошибок === неопределенный",
-        "pt": "tipo de modelo de correção de erros === indefinido",
-        "nl": "bugfixing model type == = ongedefinieerd",
-        "fr": "type de modèle de correction de bugs === indéfini",
-        "it": "bugfixing model type == non definita",
-        "es": "tipo de modelo de bugfixing ===",
-        "pl": "typ modelu mocowania błędów = = = niezdefiniowany",
-        "uk": "тип моделі виправлення помилок ==",
-        "zh-cn": "未定义的除错模式类型qq"
       }
     },
     "titleLang": {
